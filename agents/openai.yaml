@@ -1,0 +1,8 @@
+interface:
+  display_name: "Local PDF Text Extractor"
+  short_description: "Extract local PDFs into structured page text with quality reports"
+  brand_color: "#2563EB"
+  default_prompt: "Use $local-pdf-text-extractor to convert local PDF files into structured page text with quality metadata."
+
+policy:
+  allow_implicit_invocation: true

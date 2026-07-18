@@ -1,0 +1,26 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated extraction output and cache
+.pdf_text_cache/
+extracted-text/
+*.extraction.json
+
+# Local files and editor settings
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
